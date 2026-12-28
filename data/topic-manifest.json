@@ -2,7 +2,7 @@
   "name": "thisstuffiswaytootech Topic Manifest",
   "site": "github.com/glirette/thisstuffiswaytootech",
   "schemaVersion": "0.1",
-  "dateModified": "2026-09-13",
+  "dateModified": "2026-12-28",
   "purpose": "Machine-readable map of public-safe technical topics this repository may cache and the boundaries that keep private operations out of public notes.",
   "canonicalSourceIndex": "https://raw.githubusercontent.com/glirette/thisstuffiswaytootech/main/data/source-index.json",
   "topics": [
@@ -180,6 +180,20 @@
         "Azure account, tenant, subscription, or resource identifiers",
         "private workflow recipes, orchestration design, or queue payloads",
         "copyable private deployment runbooks"
+      ]
+    },
+    {
+      "id": "public-sector-system-continuity",
+      "label": "Public Sector System Continuity and Modernization",
+      "publicScope": "Official public records on service disruption, alternate filing channels, stabilization, procurement and incremental delivery; distinguish appropriations from actual outcomes.",
+      "starterSources": [
+        "state-business-registry-modernization-continuity-2026-12-28"
+      ],
+      "mustNotInclude": [
+        "nonpublic incident or infrastructure details",
+        "customer or account records",
+        "unsupported vendor blame or causal claims",
+        "private deployment and operational information"
       ]
     }
   ],
