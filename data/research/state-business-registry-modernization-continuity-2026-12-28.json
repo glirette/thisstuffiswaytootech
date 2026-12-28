@@ -1,0 +1,317 @@
+{
+  "schema": "public-technical-source-trail/v1",
+  "id": "state-business-registry-modernization-continuity-2026-12-28",
+  "title": "State business registry modernization and continuity: dated official records",
+  "checkedOn": "2026-12-28",
+  "scope": "Historical official statements, enacted funding and recommended continuity evaluation; not a current transaction-status service.",
+  "sources": [
+    {
+      "id": "nv-2023-sb485",
+      "title": "2023 Nevada session laws, SB 485",
+      "publisher": "Nevada Legislature",
+      "type": "enacted statute",
+      "documentDate": "2023",
+      "url": "https://www.leg.state.nv.us/Statutes/82nd2023/Stats202317.html",
+      "locator": "SB 485, sections 1–4",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "nv-2024-ifc",
+      "title": "Interim Finance Committee minutes",
+      "publisher": "Nevada Legislature",
+      "type": "legislative testimony",
+      "documentDate": "2024-10-10",
+      "url": "https://www.leg.state.nv.us/App/InterimCommittee/REL/Document/32214#page=42",
+      "locator": "October 10, 2024 minutes pp. 33–35 (included in February 19, 2026 agenda packet)",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "nv-2025-senate",
+      "title": "Senate Committee on Finance minutes",
+      "publisher": "Nevada Legislature",
+      "type": "legislative testimony",
+      "documentDate": "2025-05-20",
+      "url": "https://archive.leg.state.nv.us/Session/83rd2025/Minutes/Senate/FIN/Final/1153.pdf#page=6",
+      "locator": "pp. 6–7, SB 487 discussion",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "nv-2025-assembly",
+      "title": "Assembly Committee on Ways and Means minutes",
+      "publisher": "Nevada Legislature",
+      "type": "legislative testimony",
+      "documentDate": "2025-05-29",
+      "url": "https://archive.leg.state.nv.us/Session/83rd2025/Minutes/Assembly/WM/Final/1292.pdf#page=3",
+      "locator": "pp. 3–4, SB 487 discussion",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "nv-2025-sb487",
+      "title": "SB 487 enrolled",
+      "publisher": "Nevada Legislature",
+      "type": "enacted appropriation",
+      "documentDate": "2025-07-01 (effective)",
+      "url": "https://archive.leg.state.nv.us/Session/83rd2025/Bills/SB/SB487_EN.pdf#page=1",
+      "locator": "sections 1–2",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "or-2014-sos",
+      "title": "Update on Secretary of State online systems",
+      "publisher": "Oregon Secretary of State",
+      "type": "agency incident update",
+      "documentDate": "2014-02-12",
+      "url": "https://apps.oregon.gov/oregon-newsroom/OR/SOS/Posts/Post/update-on-secretary-of-state-online-systems-2037",
+      "locator": "Business registry, UCC, copies, payment and notary service FAQ",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "tx-2026-cutover",
+      "title": "Changes Coming to Texas Secretary of State Business Filings",
+      "publisher": "Texas Secretary of State",
+      "type": "planned service transition notice",
+      "documentDate": "2026-09-22 (news listing)",
+      "url": "https://www.sos.texas.gov/homepage/news?date=All&month=All&search=Changes+Coming+to+Texas+Secretary+of+State+Business+Filings",
+      "locator": "September 22 release, availability and submission cutoffs",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "wy-2026-rules",
+      "title": "Notice of commencement of alternative filing procedures and emergency rules",
+      "publisher": "Wyoming Secretary of State",
+      "type": "official emergency rule packet",
+      "documentDate": "2026-12-21",
+      "url": "https://sos.wyo.gov/Rules/docs/SOS_Emergency_Rule-20261222.pdf#page=4",
+      "locator": "notice and Governor's memo",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "gao-agile",
+      "title": "GAO Agile Assessment Guide",
+      "publisher": "U.S. Government Accountability Office",
+      "type": "government modernization guidance",
+      "documentDate": "2023-12-15 (revision)",
+      "url": "https://www.gao.gov/products/gao-24-105506",
+      "locator": "Fast Facts and Highlights",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "wy-sf0012-introduced",
+      "title": "2027 Senate File 0012, introduced version 27LSO-0257",
+      "publisher": "Wyoming Legislature",
+      "type": "proposed legislation",
+      "documentDate": "2027 general session (prefiled)",
+      "url": "https://wyoleg.gov/2027/Introduced/SF0012.pdf",
+      "locator": "Proposed W.S. 40-33-102, 104–107; sections 4–5",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "wy-sf0012-fiscal",
+      "title": "2027 SF0012 fiscal note",
+      "publisher": "Wyoming Legislative Service Office",
+      "type": "proposed bill fiscal note",
+      "documentDate": "2027 general session",
+      "url": "https://www.wyoleg.gov/2027/Fiscal/SF0012.pdf#page=1",
+      "locator": "27LSO-0257 v1.0, FY 2028 contractual services and implementation-cost caveat",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "nv-rfp-2024",
+      "title": "Bid Solicitation 04SOS-S2861",
+      "publisher": "Nevada State Purchasing",
+      "type": "official procurement record",
+      "documentDate": "2024-06-28 to 2024-10-17",
+      "url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=04SOS-S2861",
+      "locator": "Header and amendments 1–6",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "nv-2025-contract-amend1",
+      "title": "Board of Examiners June 10, 2025 contract summary",
+      "publisher": "Nevada Governor's Office of Finance",
+      "type": "official contract summary",
+      "documentDate": "2025-06-10",
+      "url": "https://www.budget.nv.gov/siteassets/meetings/board-of-examiners/2025/6-10-2025_Agenda_Item_12_Contracts_Summary.pdf#page=1",
+      "locator": "Item 5, contract 29960, first amendment",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "nv-2025-contract-amend2",
+      "title": "Board of Examiners December 9, 2025 contract summary",
+      "publisher": "Nevada Governor's Office of Finance",
+      "type": "official contract summary",
+      "documentDate": "2025-12-09",
+      "url": "https://www.budget.nv.gov/siteassets/meetings/board-of-examiners/2025/12-9-2025_Agenda_Item_11_Contracts_Summary.pdf#page=1",
+      "locator": "Item 4, contract 29960, second amendment",
+      "checkedOn": "2026-12-28"
+    },
+    {
+      "id": "wa-2025-annual-report",
+      "title": "Economic & Business Resilience Newsletter",
+      "publisher": "Washington Governor's Office / Office of Financial Management",
+      "type": "agency public service notice",
+      "documentDate": "2025-11-13",
+      "url": "https://content.govdelivery.com/accounts/WAGOV/bulletins/3fa6400",
+      "locator": "Corporations & Charities Division annual-report delinquency fee waiver",
+      "checkedOn": "2026-12-28"
+    }
+  ],
+  "records": [
+    {
+      "id": "nv-appropriation",
+      "jurisdiction": "Nevada",
+      "classification": "enacted funding",
+      "statement": "2023 SB 485 §2 appropriated $15 million for business registration and filing system enhancements, separately from §1 maintenance/support ($1,294,861), §3 website redesign ($61,200), and §4 improved information security ($168,591).",
+      "sourceIds": [
+        "nv-2023-sb485"
+      ],
+      "limit": "An appropriation is not an expenditure, award or total project cost."
+    },
+    {
+      "id": "nv-stabilization-2024",
+      "jurisdiction": "Nevada",
+      "classification": "reported stabilization",
+      "statement": "October 10, 2024 testimony described prioritizing critical bugs to make SilverFlume usable while preserving funds for a replacement. Officials identified security improvements, automated testing, data cleansing and storage as portable work. A legislator asked about $4.6 million already spent; agency staff said they could provide exact expenditure breakdowns.",
+      "sourceIds": [
+        "nv-2024-ifc"
+      ],
+      "limit": "Reported progress and a rounded spending figure, not an audited cost ledger or proof every expense transferred."
+    },
+    {
+      "id": "nv-stabilization-2025",
+      "jurisdiction": "Nevada",
+      "classification": "reported results",
+      "statement": "May 2025 testimony said more than 600 bugs were corrected, failed transactions decreased, and average telephone hold times fell from about 45 minutes in spring 2023 to less than five minutes by May 29, 2025. The agency also reported a $4 million community project grant and a $3.5 million reversion from the original appropriation.",
+      "sourceIds": [
+        "nv-2025-senate",
+        "nv-2025-assembly"
+      ],
+      "limit": "Agency testimony, not an independently measured service-level audit; the grant and reversion do not establish actual expenditures or net project cost."
+    },
+    {
+      "id": "nv-bill-number",
+      "jurisdiction": "Nevada",
+      "classification": "source reconciliation",
+      "statement": "The May 29 Assembly transcript prints SB 45 for the 2023 appropriation. The controlling 2023 enactment and May 20 Senate testimony identify SB 485. Use SB 485 for the enacted $15 million line.",
+      "sourceIds": [
+        "nv-2023-sb485",
+        "nv-2025-senate",
+        "nv-2025-assembly"
+      ],
+      "limit": "The transcript discrepancy does not negate the reported operational metrics."
+    },
+    {
+      "id": "nv-2025-budget",
+      "jurisdiction": "Nevada",
+      "classification": "enacted funding",
+      "statement": "2025 SB 487 appropriated $8,983,876 for the licensing modernization project, including contract staff. Effective July 1, 2025; remaining appropriation cannot be committed after June 30, 2027 and unused funds revert by September 17, 2027.",
+      "sourceIds": [
+        "nv-2025-sb487"
+      ],
+      "limit": "Not a signed vendor contract, cash payment, or proof of completed migration."
+    },
+    {
+      "id": "nv-rfp",
+      "jurisdiction": "Nevada",
+      "classification": "competitive procurement chronology",
+      "statement": "The Nevada State Purchasing portal records public RFP 04SOS-S2861 available June 28, 2024, proposal deadline August 23, 2024, and October 17 notice of intent to award Speridian Technologies LLC. The requested attachments include scope, functional and technical requirements, pricing and service-level requirements.",
+      "sourceIds": [
+        "nv-rfp-2024"
+      ],
+      "limit": "The notice of intent is not by itself a final executed contract, acceptance test, payment or source-code ownership record."
+    },
+    {
+      "id": "nv-contract",
+      "jurisdiction": "Nevada",
+      "classification": "documented contract ceiling and scope changes",
+      "statement": "Official BOE contract summaries for Speridian contract 29960 show an original maximum of $5,676,110.74. The June 10, 2025 first amendment added $675,102 for a document scanning interface, bringing the ceiling to $6,351,212.74. The December 9 second amendment added $1,721,765 for a public information hub, cloud APIs, customization and additional project resources, bringing it to $8,072,977.74. Both summaries list a term of December 4, 2024 to November 30, 2028.",
+      "sourceIds": [
+        "nv-2025-contract-amend1",
+        "nv-2025-contract-amend2"
+      ],
+      "limit": "These are contract maxima and amendment purposes, not total project costs, vendor payments, invoice totals, procurement effectiveness or evidence of the final current service performance."
+    },
+    {
+      "id": "or-continuity",
+      "jurisdiction": "Oregon",
+      "classification": "agency-reported cyber incident continuity",
+      "statement": "The February 12, 2014 Oregon SOS FAQ reported services temporarily offline following detected intrusion. From February 2, businesses could request registry/UCC searches and copies by phone or email and submit business filings by fax, mail, or in person. Passwords were deleted as a safety measure and users were to reset them.",
+      "sourceIds": [
+        "or-2014-sos"
+      ],
+      "limit": "A historical response, not a present filing instruction or independent finding concerning breach impact or recovery date."
+    },
+    {
+      "id": "wa-continuity",
+      "jurisdiction": "Washington",
+      "classification": "agency-reported technical/cloud disruption",
+      "statement": "The November 13, 2025 Governor/OFM bulletin attributed online filing downtime to technical issues and a worldwide Azure outage. Annual-report delinquency fees were waived until November 25, 2025; notices were still issued November 1, including cases where filings might be pending.",
+      "sourceIds": [
+        "wa-2025-annual-report"
+      ],
+      "limit": "Specific historical fee relief, not a blanket change of statutory filing deadlines, a cyberattack attribution, or current status."
+    },
+    {
+      "id": "tx-cutover",
+      "jurisdiction": "Texas",
+      "classification": "planned modernization outage",
+      "statement": "Texas announced a planned September 25–29, 2026 online filing/search/order outage for SOSPortal migration, with time-specific expedited handling and acceptance of standard filings over the counter subject to processing delay. The announced design included multifactor authentication.",
+      "sourceIds": [
+        "tx-2026-cutover"
+      ],
+      "limit": "A published plan, not a cyber incident, measured uptime, or proof every announced feature or date was achieved."
+    },
+    {
+      "id": "wy-rules-continuity",
+      "jurisdiction": "Wyoming",
+      "classification": "agency emergency response",
+      "statement": "The December 21, 2026 Registrar notice authorized alternative administrative-rule submissions after the December 20 cybersecurity incident made the Administrative Rules System unavailable. The emergency amendment addresses alternative secure means of submission and processing while retaining statutory prerequisites.",
+      "sourceIds": [
+        "wy-2026-rules"
+      ],
+      "limit": "Applies to administrative rules, not automatic authorization to accept business registry filings, issue copies or certificates, or process apostilles by the same pathway."
+    },
+    {
+      "id": "wy-digital-identifier",
+      "jurisdiction": "Wyoming",
+      "classification": "prefiled proposed architecture",
+      "statement": "2027 SF0012 as introduced would require a voluntary commercial digital identifier system by December 31, 2028, with cryptographic attestations of state business records, public verification through web/API, and updates and revocation. The proposed $1 million General Fund appropriation is for development and implementation; its fiscal note says estimated implementation costs remain unknown pending stakeholder consultation.",
+      "sourceIds": [
+        "wy-sf0012-introduced",
+        "wy-sf0012-fiscal"
+      ],
+      "limit": "Introduced proposal, not enacted law, current service, contract, paid invoice or final project estimate."
+    },
+    {
+      "id": "wy-digital-trust-boundary",
+      "jurisdiction": "Wyoming",
+      "classification": "prefiled proposed trust and portability requirements",
+      "statement": "Proposed W.S. 40-33-102(a)(iv) distinguishes a recorded relationship, role or delegation from the validity or continuing legal effect of that authority. Proposed §§ 106–107 address vendor-independent verification, open standards, practicable open-source preference and a free public repository of state verification keys, signature specifications and historical key lifecycle records.",
+      "sourceIds": [
+        "wy-sf0012-introduced"
+      ],
+      "limit": "A verified signature authenticates a record or assertion within its trust model; it does not by itself prove all underlying roles, signer identity, business legitimacy or operational compliance. The bill's good-faith reliance provision is proposed, not existing protection."
+    },
+    {
+      "id": "principle",
+      "jurisdiction": "General",
+      "classification": "recommended evaluation",
+      "statement": "Separate stabilization of essential public services from replacement. Set service-level, security, recovery, data portability, and incremental delivery acceptance criteria. Track appropriations, executed agreements, payment and actual outcomes separately. Publish affected service status, alternatives and actual restoration.",
+      "sourceIds": [
+        "nv-2024-ifc",
+        "nv-2025-assembly",
+        "or-2014-sos",
+        "tx-2026-cutover",
+        "wy-2026-rules",
+        "gao-agile"
+      ],
+      "limit": "Evaluation recommendations, not a state-law mandate, procurement finding, cause attribution, or guarantee of future recovery."
+    }
+  ],
+  "recheckBeforeUse": true,
+  "limitations": [
+    "No private operational details, credentials, customer data or private deployment configuration.",
+    "No inference of common attack, specific vendor culpability, actual spending from budget authorization, full recovery or final procurement outcome.",
+    "Check current state instructions before sending filings or documents."
+  ]
+}
